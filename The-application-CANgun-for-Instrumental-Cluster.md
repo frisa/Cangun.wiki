@@ -2,8 +2,7 @@
 The embededd software development for the instrumental cluster requires the additional efford, which is connected with the external controlling of the target device and with the issues tracking overhead. To simplify the problem solving and to decrease the analysis time there could be developed the support application which controls the CAN trafic to the instrumental cluster and together with the issue tracking system which contains the information about the steps in the CAN communication to reproduce/ test the issue.
 
 ## The issue tracking interface
-![](Cangun/mrdb.PNG)
-
+![](https://github.com/frisa/Cangun/blob/master/mrdb.PNG)
 ## The CAN trafic observer
 
 ## The CAN sequencer
