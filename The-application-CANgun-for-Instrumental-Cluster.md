@@ -8,4 +8,4 @@ The embededd software development for the instrumental cluster requires the addi
 ![](https://github.com/frisa/Cangun/blob/master/trafic.PNG)
 
 ## The CAN sequencer
-https://github.com/frisa/Cangun/blob/master/sequencer.PNG
+![](https://github.com/frisa/Cangun/blob/master/sequencer.PNG)
