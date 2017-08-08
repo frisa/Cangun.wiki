@@ -3,6 +3,9 @@ The embededd software development for the instrumental cluster requires the addi
 
 ## The issue tracking interface
 ![](https://github.com/frisa/Cangun/blob/master/mrdb.PNG)
+
 ## The CAN trafic observer
+![](https://github.com/frisa/Cangun/blob/master/trafic.PNG)
 
 ## The CAN sequencer
+https://github.com/frisa/Cangun/blob/master/sequencer.PNG
